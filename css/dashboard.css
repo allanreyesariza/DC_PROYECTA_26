@@ -1,0 +1,488 @@
+ /* Reseteo básico para evitar márgenes/paddings inesperados */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9f9f9;
+}
+
+.top-header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+    
+}
+
+.top-header h1 {
+    margin: 0;
+    font-size: 1.4em;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-nav {
+    margin: 0;  /* eliminar márgenes predeterminados si los hubiera */
+    padding: 0; /* lo mismo con padding */
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+.main-content {
+    padding-top: 0; /* elimina espacio arriba */
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+
+.site-footer {
+    text-align: center;
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+.dashboard-cards {
+   .dashboard-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+    margin-top: 0; /* elimina margen arriba */
+    justify-content: flex-end; /* alinea a la derecha */
+    align-items: flex-start; /* alinea arriba */
+}
+
+.card {
+    flex: 0 1 130px; /* ancho base pequeño */
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px 10px; /* menos padding */
+    text-align: center;
+    text-decoration: none;
+    font-size: 0.9em;
+    color: #2c3e50;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, background-color 0.3s;
+}
+
+.card:hover {
+    background-color: #f2f2f2;
+    transform: translateY(-3px);
+    cursor: pointer;
+}
+
+.cliente-panel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.panel-clientes-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.panel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.panel-card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-decoration: none;
+    padding: 30px 20px;
+    color: #333;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.panel-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.panel-card .icon {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.panel-card .label {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.dev-info {
+    margin-top: 50px;
+    color: #777;
+    font-style: italic;
+}
+
+.titulo-modulo {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.mensaje-vacio {
+    font-size: 16px;
+    color: #777;
+    margin-top: 10px;
+}
+
+
+
+.formulario-subida {
+    background-color: #f5f5f5;
+    padding: 24px 28px;
+    margin: 30px auto 40px;
+    border-radius: 12px;
+    max-width: 600px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.07);
+    font-family: 'Segoe UI', sans-serif;
+    border-left: 5px solid #3399cc;
+}
+
+.formulario-subida h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333333;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.formulario-subida label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #444444;
+}
+
+.formulario-subida textarea,
+.formulario-subida input[type="file"],
+.formulario-subida button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+.formulario-subida textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.formulario-subida button {
+    background-color: #3399cc;
+    color: white;
+    font-weight: 500;
+    border: none;
+    padding: 10px 16px;
+    width: auto;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario-subida button:hover {
+    background-color: #2a80a0;
+}
+
+.mensaje-subida {
+    text-align: center;
+    color: #28a745;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.seccion-documentos {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1100px;
+    margin: 40px auto;
+    gap: 40px;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.contenido-documentos {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contenido-documentos h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.mensaje-vacio {
+    font-size: 16px;
+    color: #777;
+    font-style: italic;
+}
+
+.volver-panel {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.btn-volver {
+    display: inline-block;
+    background-color: #cccccc;
+    color: #333;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-volver:hover {
+    background-color: #bbb;
+}
+
+.info-cliente {
+  max-width: 800px;
+  margin: 50px auto;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.info-cliente h2, .info-cliente h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.info-cliente ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 25px;
+}
+
+.info-cliente li {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #444;
+}
+
+.info-cliente strong {
+  color: #222;
+}
+
+.tabla-clientes {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+
+.tabla-clientes th, .tabla-clientes td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+  font-size: 14px;
+}
+
+.tabla-clientes th {
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.tabla-clientes tr:hover {
+  background-color: #f1f1f1;
+}
+
+.volver-panel {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn-volver {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn-volver:hover {
+  background-color: #0056b3;
+}
+
+/* ===== Dashboard: contenedor general ===== */
+.modulos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ===== Cada módulo como tarjeta ===== */
+.modulo {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.modulo:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Título del módulo ===== */
+.modulo h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #3b5f8a; /* Azul suave */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+h2 {
+  text-align: center;
+  margin: 20px 0 10px;
+  font-size: 1.8em;
+  color: #2c3e50;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.modulos {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* Fuerza 5 tarjetas por fila */
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 10px;
+}
+
+.card {
+  background: #e6f0ff;
+  border-radius: 12px;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-left: 5px solid #007bff;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 6px;
+  color: #0056b3;
+  font-size: 1.2em;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.95em;
+  color: #333;
+}
+
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  background: #d0e5ff; /* Más oscuro en hover */
+}
+
+/* Media Queries para responsividad */
+
+@media (max-width: 1200px) {
+  .dashboard-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .dashboard-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 10px;
+  align-items: stretch; /* <-- Asegura que todas las tarjetas se estiren igual */
+}
+
+.card {
+  display: flex;
+  flex-direction: column;       /* Para que los elementos hijos se alineen en columna */
+  justify-content: space-between; /* Distribuye contenido de arriba a abajo */
+  height: 100%;                 /* Ocupa todo el alto disponible */
+}
+
