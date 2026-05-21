@@ -1,10 +1,10 @@
  <?php
 // conexion.php
 
-$servername = "sql300.infinityfree.com";
-$username   = "if0_38889616";
-$password   = "N0d3M5zpwENb2E"; // ← considera mover a config.php
-$database   = "if0_38889616_despacho_contable";
+$servername = "localhost";
+$username   = "root";
+$password   = "";
+$database   = "despacho_contable";
 
 // Crear conexión
 $conn = new mysqli($servername, $username, $password, $database);

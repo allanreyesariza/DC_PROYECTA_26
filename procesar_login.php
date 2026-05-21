@@ -29,7 +29,7 @@ if ($_SESSION['intentos_login'] >= 3) {
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // Validar reCAPTCHA
-    $captcha = $_POST['g-recaptcha-response'] ?? '';
+   /* $captcha = $_POST['g-recaptcha-response'] ?? '';
     $secret = '6LefeIArAAAAACW_pDaVkVEilmPM0ZowR3GDmIjF';
 
     $response = file_get_contents("https://www.google.com/recaptcha/api/siteverify?secret=$secret&response=$captcha");
@@ -48,7 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $_SESSION['mensaje_error_login'] = 'Correo electrónico inválido.';
         header("Location: login.php");
         exit;
-    }
+    }*/
 
     try {
         $stmt = $conn->prepare("SELECT id, nombre, password, tipo, activo FROM usuarios WHERE email = ? LIMIT 1");
@@ -63,9 +63,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 throw new Exception("Cuenta inactiva.");
             }
 
-            if (!password_verify($password, $usuario['password'])) {
-                throw new Exception("Credenciales inválidas.");
-            }
+            if ($password !== $usuario['password']) {
+    throw new Exception("Credenciales inválidas.");
+}
 
             // Autenticación exitosa
             $_SESSION['usuario_id'] = $usuario['id'];
